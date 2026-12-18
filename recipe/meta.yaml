@@ -1,5 +1,5 @@
 {% set name = "sophios" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/PolusAI/sophios/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 7029fc25d70779aa42a170fbbbb65b2bf81adf314447b0de831609ce568ec116
+  sha256: add128e457b04ade6ec1c5b97667ed641a5a64846b8046c142ad0888f4051a77
 
 build:
   noarch: python
